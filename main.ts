@@ -259,7 +259,7 @@ function solvePuzzle(W: number, H: number, rowClues: number[][], colClues: numbe
 }
 
 // Total work budget for the whole set (line-solve calls), split by puzzle area.
-const TOTAL_WORK = 600000;
+const TOTAL_WORK = 500000;
 
 function parsePuzzle(text: string): { W: number, H: number, rowClues: number[][], colClues: number[][] } {
   const lines = text.split('\n').filter((l) => l.length > 0);
